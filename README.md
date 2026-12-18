@@ -10,6 +10,26 @@ I build Windows desktop tools in Rust and contribute fixes to open-source softwa
 
 [Dashboard walkthrough](https://github.com/ARTA-MA/Harvester/blob/main/docs/ui-2.0.md) · [Releases](https://github.com/ARTA-MA/Harvester/releases)
 
+<details>
+<summary><strong>Explore the Harvester dashboard</strong></summary>
+
+The demo uses a simulated game window. Harvester skips the first base because it misses the gold target, then pauses when both targets are met.
+
+[![Harvester dashboard paused on a match, with both resource targets met](https://raw.githubusercontent.com/ARTA-MA/Harvester/v2.0.0/media/scouting-session.png)](https://github.com/ARTA-MA/Harvester/blob/main/docs/ui-2.0.md#follow-the-search-in-the-demo)
+
+[Watch the short animated demo](https://raw.githubusercontent.com/ARTA-MA/Harvester/main/docs/media/harvester-2.0-match-50fps.gif) · [See the dashboard guide](https://github.com/ARTA-MA/Harvester/blob/main/docs/ui-2.0.md)
+
+</details>
+
 ## Open-source contribution · WinRust
 
 [Preserve the keyboard layout selected in the language picker](https://github.com/Lemxy/WinRust/pull/846) fixed a focus-change bug that could undo the selected layout. The fix was tested on Windows and merged into WinRust's main branch.
+
+<details>
+<summary><strong>How the WinRust fix was verified</strong></summary>
+
+- Reproduced the layout switching back after focus returned to the original window.
+- Checked that the selected layout persisted and that a different window taking focus did not receive the stale request.
+- Ran the Windows build, lint, and test suite. [See the PR and verification notes](https://github.com/Lemxy/WinRust/pull/846).
+
+</details>
