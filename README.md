@@ -3,7 +3,7 @@
   <img src="./assets/arta.svg" width="100%" alt="Arta — Windows desktop developer">
 </picture>
 
-I build desktop tools in **Rust** and **Python**. My tray app [ResSwitch](https://github.com/ARTA-MA/resswitch) changes the screen resolution when I press <kbd>Alt</kbd> + <kbd>F12</kbd>.
+I enjoy turning complex problems into simple, reliable software. Most of my work revolves around **Rust**, **Python**, and the Windows ecosystem.
 
 ## Selected projects
 
